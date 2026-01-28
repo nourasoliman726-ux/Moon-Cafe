@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Shopping Cart - Moon Cafe</title>
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+        <!-- Google Fonts -->
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap"
+            rel="stylesheet">
+        <!-- Font Awesome -->
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <!-- Bootstrap Icons -->
+        <link rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="style1.css">
+        <link rel="stylesheet" href="style2.css">
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2"
+                    href="index.html">
+                    <img src="img/home/logo.png" alt="Moon Cafe Logo"
+                        class="logo">
+                    <span class="brand-text">Moon Cafe</span>
+                </a>
+
+                <button class="navbar-toggler" data-bs-toggle="collapse"
+                    data-bs-target="#nav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="nav">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#menu">Menu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link"
+                                href="index.html#gallery">Gallery</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="cart.html">
+                                Cart
+                                <span class="badge bg-primary ms-1 d-none"
+                                    id="cartCount">0</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="login.html"
+                                aria-label="Account login and signup">
+                                <i class="fas fa-user"></i> Account
+                            </a>
+                        </li>
+                        <li class="nav-item ms-lg-3">
+                            <button class="btn btn-sm btn-outline-secondary"
+                                onclick="toggleMode()">
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                    width="16" height="16" fill="currentColor"
+                                    class="bi bi-moon-fill" viewBox="0 0 16 16">
+                                    <path
+                                        d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278" />
+                                </svg>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Cart Content -->
+        <section class="cart-page">
+            <div class="container">
+                <h1 class="mb-4"
+                    style="font-family: 'Playfair Display', serif;">
+                    <i class="fas fa-shopping-cart"></i> Your Shopping Cart
+                </h1>
+
+                <div class="row">
+                    <!-- Cart Items -->
+                    <div class="col-lg-8">
+                        <div id="cart-items-container">
+                            <!-- سيتم ملئه بالـ JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- Cart Summary -->
+                    <div class="col-lg-4">
+                        <div class="cart-summary">
+                            <h3 class="mb-4">Order Summary</h3>
+
+                            <div class="d-flex justify-content-between mb-3">
+                                <span>Subtotal:</span>
+                                <span id="subtotal">$0.00</span>
+                            </div>
+
+                            <div class="d-flex justify-content-between mb-3">
+                                <span>Tax (14%):</span>
+                                <span id="tax">$0.00</span>
+                            </div>
+
+                            <hr>
+
+                            <div class="d-flex justify-content-between mb-4">
+                                <strong>Total:</strong>
+                                <strong id="total"
+                                    class="text-primary fs-4">$0.00</strong>
+                            </div>
+
+                            <button class="btn btn-main w-100 mb-2"
+                                onclick="checkout()">
+                                <i class="fas fa-credit-card"></i> Checkout
+                            </button>
+
+                            <button class="btn btn-outline w-100"
+                                onclick="clearCart()">
+                                <i class="fas fa-trash"></i> Clear Cart
+                            </button>
+
+                            <a href="index.html#menu"
+                                class="btn btn-link w-100 mt-2">
+                                <i class="fas fa-arrow-left"></i> Continue
+                                Shopping
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ===================================Footer====================================== -->
+        <footer class="footer">
+            <div class="container">
+                <div class="row g-4">
+
+                    <!--  ---------------------- About Section ----------------------  -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-section">
+                            <div class="d-flex align-items-center gap-2 mb-3">
+                                <img src="img/home/logo.png"
+                                    alt="Moon Cafe Logo" class="footer-logo">
+                                <h3 class="footer-title">Moon Cafe</h3>
+                            </div>
+                            <p class="footer-text">
+                                Crafting perfect moments with premium coffee and
+                                a calm atmosphere.
+                                Your favorite place to relax, work, and enjoy.
+                            </p>
+                            <div class="social-links">
+                                <a href="#" aria-label="Facebook"><i
+                                        class="bi bi-facebook"></i></a>
+                                <a href="#" aria-label="Instagram"><i
+                                        class="bi bi-instagram"></i></a>
+                                <a href="#" aria-label="Twitter"><i
+                                        class="bi bi-twitter"></i></a>
+                                <a href="#" aria-label="LinkedIn"><i
+                                        class="bi bi-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--  ---------------------- Quick Links ----------------------  -->
+                    <div class="col-lg-2 col-md-6">
+                        <div class="footer-section">
+                            <h4 class="footer-subtitle">Quick Links</h4>
+                            <ul class="footer-links">
+                                <li><a href="index.html#home">Home</a></li>
+                                <li><a href="index.html#menu">Menu</a></li>
+                                <li><a
+                                        href="index.html#gallery">Gallery</a></li>
+                                <li><a href="cart.html">Cart</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!--  ---------------------- Opening Hours ----------------------  -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-section">
+                            <h4 class="footer-subtitle">Opening Hours</h4>
+                            <ul class="footer-hours">
+                                <li>
+                                    <span>Monday - Friday</span>
+                                    <span>7:00 AM - 11:00 PM</span>
+                                </li>
+                                <li>
+                                    <span>Saturday - Sunday</span>
+                                    <span>8:00 AM - 12:00 AM</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!--  ---------------------- Contact Info ----------------------  -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-section">
+                            <h4 class="footer-subtitle">Contact Us</h4>
+                            <ul class="footer-contact">
+                                <li>
+                                    <i class="bi bi-geo-alt-fill"></i>
+                                    <span>123 Coffee Street, Cairo, Egypt</span>
+                                </li>
+                                <li>
+                                    <i class="bi bi-telephone-fill"></i>
+                                    <span>+20 123 456 7890</span>
+                                </li>
+                                <li>
+                                    <i class="bi bi-envelope-fill"></i>
+                                    <span>info@mooncafe.com</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!--  ---------------------- Copyright ----------------------  -->
+                <div class="footer-bottom">
+                    <div class="row align-items-center">
+                        <div class="col-md-6 text-center text-md-start">
+                            <p class="mb-0">
+                                &copy; 2026 Moon Cafe. All rights reserved.
+                            </p>
+                        </div>
+                        <div class="col-md-6 text-center text-md-end">
+                            <p class="mb-0">
+                                Designed with <i class="bi bi-stars"></i> by
+                                Moon Team
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </footer>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="js2.js"></script>
+    </body>
+</html>

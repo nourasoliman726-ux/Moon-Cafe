@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Moon Cafe</title>
+        <!-- Bootstrap css -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+        <!-- Google Fonts -->
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap"
+            rel="stylesheet">
+        <!-- Font Awesome -->
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <!-- Bootstrap Icons -->
+        <link rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="style1.css">
+    </head>
+    <body>
+        <!-- ===================================Noura====================================== -->
+        <!-- ===================================Navbar====================================== -->
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container">
+
+                <a class="navbar-brand d-flex align-items-center gap-2"
+                    href="#">
+                    <img src="img/home/logo.png" alt="Moon Cafe Logo"
+                        class="logo">
+                    <span class="brand-text">Moon Cafe</span>
+                </a>
+
+                <button
+                    class="navbar-toggler"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#nav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="nav">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#home"
+                                aria-label="Go to home page">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#menu"
+                                aria-label="View our menu">Menu</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#gallery"
+                                aria-label="Browse our gallery">Gallery</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="cart.html"
+                                aria-label="View shopping cart">
+                                Cart
+                                <span class="badge bg-primary ms-1 d-none"
+                                    id="cartCount">0</span>
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="login.html"
+                                aria-label="Account login and signup">
+                                <i class="fas fa-user"></i> Account
+                            </a>
+                        </li>
+
+                        <li class="nav-item ms-lg-3">
+                            <button
+                                class="btn btn-sm btn-outline-secondary"
+                                onclick="toggleMode()"
+                                aria-label="Toggle dark mode"
+                                title="Switch between light and dark mode">
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="16"
+                                    height="16"
+                                    fill="currentColor"
+                                    class="bi bi-moon-fill"
+                                    viewBox="0 0 16 16"
+                                    aria-hidden="true">
+                                    <path
+                                        d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278" />
+                                </svg>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+
+        <!-- ===================================Home Section====================================== -->
+        <section class="home" id="home">
+            <div class="container">
+                <div class="row align-items-center gy-5">
+
+                    <div
+                        class="col-12 col-md-6 order-2 order-md-1
+                text-center text-md-start">
+
+                        <h1 class="display-5">
+                            Crafted Coffee<br>
+                            <span>Calm Moments</span>
+                        </h1>
+
+                        <p class="mt-4 mx-auto mx-md-0">
+                            A professional graduation project showcasing a
+                            modern cafe
+                            homepage with a strong visual identity and smooth
+                            user
+                            experience.
+                        </p>
+
+                        <div
+                            class="d-flex flex-column flex-md-row gap-3
+                    justify-content-center justify-content-md-start mt-4">
+
+                            <button class="btn-main"
+                                onclick="document.getElementById('menu').scrollIntoView({behavior: 'smooth'})">
+                                Explore Menu
+                            </button>
+                            <button class="btn-outline">Reserve a Table</button>
+
+                        </div>
+                    </div>
+
+                    <div
+                        class="col-12 col-md-6 order-1 order-md-2
+                text-center">
+
+                        <img
+                            src="img/home/bg.png"
+                            class="img-fluid w-75 imagea"
+                            alt="Coffee">
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================Why Choose Section====================================== -->
+        <section class="py-5">
+            <div class="container">
+
+                <div class="text-center mb-5">
+                    <h2
+                        class="fw-bold"
+                        style="font-family: 'Playfair Display', serif;">
+                        Why Choose Moon Cafe?
+                    </h2>
+
+                    <p class="mt-2">
+                        We offer more than coffee — we create calm moments.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-12 col-md-4">
+                        <div
+                            class="Choose p-4 text-center rounded shadow-sm h-100">
+                            <div class="fs-1 mb-3">☕</div>
+                            <h5 class="fw-semibold">Premium Coffee</h5>
+                            <p class="mt-2">
+                                High quality beans brewed with passion and care.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4">
+                        <div
+                            class="Choose p-4 text-center rounded shadow-sm h-100">
+                            <div class="fs-1 mb-3">🌿</div>
+                            <h5 class="fw-semibold">Calm Atmosphere</h5>
+                            <p class="mt-2">
+                                A peaceful place designed for comfort and
+                                relaxation.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4">
+                        <div
+                            class="Choose p-4 text-center rounded shadow-sm h-100">
+                            <div class="fs-1 mb-3">📶</div>
+                            <h5 class="fw-semibold">Work Friendly</h5>
+                            <p class="mt-2">
+                                Free Wi-Fi and cozy corners perfect for
+                                productivity.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- __________________________________________________________________________________ -->
+        <!-- ===================================Mohy====================================== -->
+        <!-- ===================================Menu Section====================================== -->
+        <section id="menu" class="py-5">
+            <div class="container">
+
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold"
+                        style="font-family: 'Playfair Display', serif;">
+                        Our Menu
+                    </h2>
+                    <p class="mt-2">
+                        Freshly crafted drinks & calm moments
+                    </p>
+                </div>
+
+                <div class="text-end mb-4">
+                    <a href="cart.html" class="btn btn-cart"
+                        aria-label="View cart">
+                        <i class="fas fa-shopping-cart"></i>
+                        Cart
+                        <span class="badge bg-primary ms-1"
+                            id="cart-badge">0</span>
+                    </a>
+                </div>
+
+                <div id="menu-container" class="row g-4">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- __________________________________________________________________________________ -->
+        <!-- ===================================Menna====================================== -->
+        <!-- ===================================Gallery Section====================================== -->
+        <section id="gallery" class="py-5">
+            <div class="container">
+                <div class="gallery">
+                    <h1 class="text-center p-2 fw-bold"
+                        style="font-family: 'Playfair Display', serif;">
+                        Gallery
+                    </h1>
+
+                    <h2 class="p-5">
+                        <i class="bi bi-stars"></i> Our Special Place
+                    </h2>
+                    <div
+                        class="place d-flex flex-row flex-wrap gap-3 justify-content-around mb-5">
+                        <div><img src="img/gallery/pl3.jpeg" class="imgss"
+                                alt="Special Place"></div>
+                        <div><img src="img/gallery/pl1.jpeg" class="imgss"
+                                alt="Special Place"></div>
+                        <div><img src="img/gallery/pl2.jpeg" class="imgss"
+                                alt="Special Place"></div>
+                    </div>
+
+                    <h2 class="p-5">
+                        <i class="bi bi-stars"></i> Enjoy Your Breakfast
+                    </h2>
+                    <div
+                        class="place d-flex flex-row flex-wrap gap-3 justify-content-around mb-5">
+                        <div><img src="img/gallery/br.jpeg" class="imgss"
+                                alt="Breakfast"></div>
+                        <div><img src="img/gallery/br1.jpeg" class="imgss"
+                                alt="Breakfast"></div>
+                        <div><img src="img/gallery/br2.jpeg" class="imgss"
+                                alt="Breakfast"></div>
+                    </div>
+
+                    <h2 class="p-5">
+                        <i class="bi bi-stars"></i> Special Coffee Just for you
+                    </h2>
+                    <div id="carouselExample" class="carousel slide mb-5"
+                        data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active text-center">
+                                <img src="img/gallery/co.jpeg"
+                                    class="car_img d-block mx-auto"
+                                    alt="Coffee">
+                            </div>
+                            <div class="carousel-item text-center">
+                                <img src="img/gallery/co1.jpeg"
+                                    class="car_img d-block mx-auto"
+                                    alt="Coffee">
+                            </div>
+                            <div class="carousel-item text-center">
+                                <img src="img/gallery/co2.jpeg"
+                                    class="car_img d-block mx-auto"
+                                    alt="Coffee">
+                            </div>
+                            <div class="carousel-item text-center">
+                                <img src="img/gallery/co3.jpeg"
+                                    class="car_img d-block mx-auto"
+                                    alt="Coffee">
+                            </div>
+                            <div class="carousel-item text-center">
+                                <img src="img/gallery/co4.jpeg"
+                                    class="car_img d-block mx-auto"
+                                    alt="Coffee">
+                            </div>
+                            <div class="carousel-item text-center">
+                                <img src="img/gallery/co5.jpeg"
+                                    class="car_img d-block mx-auto"
+                                    alt="Coffee">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button"
+                            data-bs-target="#carouselExample"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"
+                                aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button"
+                            data-bs-target="#carouselExample"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon"
+                                aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+
+                    <h2 class="p-5">
+                        <i class="bi bi-stars"></i> Enjoy Your Work Time
+                    </h2>
+                    <div
+                        class="place d-flex flex-row flex-wrap gap-3 justify-content-around mb-5">
+                        <div><img src="img/gallery/your.jpeg" class="imgss"
+                                alt="Work Time"></div>
+                        <div><img src="img/gallery/your1.jpeg" class="imgss"
+                                alt="Work Time"></div>
+                        <div><img src="img/gallery/wo.jpeg" class="imgss"
+                                alt="Work Time"></div>
+                    </div>
+
+                    <h2 class="p-5">
+                        <i class="bi bi-stars"></i> Special Moments with your
+                        friends
+                    </h2>
+                    <div
+                        class="place d-flex flex-row flex-wrap gap-3 justify-content-around mb-5">
+                        <div><img src="img/gallery/fr.jpeg" class="imgss"
+                                alt="Friends"></div>
+                        <div><img src="img/gallery/fr1.jpeg" class="imgss"
+                                alt="Friends"></div>
+                        <div><img src="img/gallery/fr2.jpeg" class="imgss"
+                                alt="Friends"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- __________________________________________________________________________________ -->
+        <!-- ===================================Footer====================================== -->
+        <footer class="footer">
+            <div class="container">
+                <div class="row g-4">
+
+                    <!-- About Section -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-section">
+                            <div class="d-flex align-items-center gap-2 mb-3">
+                                <img src="img/home/logo.png"
+                                    alt="Moon Cafe Logo" class="footer-logo">
+                                <h3 class="footer-title">Moon Cafe</h3>
+                            </div>
+                            <p class="footer-text">
+                                Crafting perfect moments with premium coffee and
+                                a calm atmosphere.
+                                Your favorite place to relax, work, and enjoy.
+                            </p>
+                            <div class="social-links">
+                                <a href="#" aria-label="Facebook"><i
+                                        class="bi bi-facebook"></i></a>
+                                <a href="#" aria-label="Instagram"><i
+                                        class="bi bi-instagram"></i></a>
+                                <a href="#" aria-label="Twitter"><i
+                                        class="bi bi-twitter"></i></a>
+                                <a href="#" aria-label="LinkedIn"><i
+                                        class="bi bi-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ----------------Quick Links ---------------------- -->
+                    <div class="col-lg-2 col-md-6">
+                        <div class="footer-section">
+                            <h4 class="footer-subtitle">Quick Links</h4>
+                            <ul class="footer-links">
+                                <li><a href="#home">Home</a></li>
+                                <li><a href="#menu">Menu</a></li>
+                                <li><a href="#gallery">Gallery</a></li>
+                                <li><a href="cart.html">Cart</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!--  ---------------------- Opening Hours ----------------------  -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-section">
+                            <h4 class="footer-subtitle">Opening Hours</h4>
+                            <ul class="footer-hours">
+                                <li>
+                                    <span>Monday - Friday</span>
+                                    <span>7:00 AM - 11:00 PM</span>
+                                </li>
+                                <li>
+                                    <span>Saturday - Sunday</span>
+                                    <span>8:00 AM - 12:00 AM</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!--  ---------------------- Contact Info ----------------------  -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-section">
+                            <h4 class="footer-subtitle">Contact Us</h4>
+                            <ul class="footer-contact">
+                                <li>
+                                    <i class="bi bi-geo-alt-fill"></i>
+                                    <span>123 Coffee Street, Cairo, Egypt</span>
+                                </li>
+                                <li>
+                                    <i class="bi bi-telephone-fill"></i>
+                                    <span>+20 123 456 7890</span>
+                                </li>
+                                <li>
+                                    <i class="bi bi-envelope-fill"></i>
+                                    <span>info@mooncafe.com</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!--  ---------------------- Copyright ----------------------  -->
+                <div class="footer-bottom">
+                    <div class="row align-items-center">
+                        <div class="col-md-6 text-center text-md-start">
+                            <p class="mb-0">
+                                &copy; 2026 Moon Cafe. All rights reserved.
+                            </p>
+                        </div>
+                        <div class="col-md-6 text-center text-md-end">
+                            <p class="mb-0">
+                                Designed with <i class="bi bi-stars"></i> by
+                                Moon Team
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </footer>
+
+        <!-- Scripts -->
+        <script src="js1.js"></script>
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>

@@ -1,0 +1,56 @@
+{
+  "Hot Drinks": [
+    { "id": 1, "name": "Espresso", "price": 3.5, "description": "Rich Italian espresso", "image": "img/menu/Hot drinks/1.Espresso.png" },
+    { "id": 2, "name": "Cappuccino", "price": 4.5, "description": "Milk foam & espresso", "image": "img/menu/Hot drinks/2.Cappuccino.jpg" },
+    { "id": 3, "name": "Caffe Latte", "price": 4.75, "description": "Smooth milk coffee", "image": "img/menu/Hot drinks/3.Caffe Latte.png" },
+    { "id": 4, "name": "Mocha", "price": 5.25, "description": "Coffee & chocolate", "image": "img/menu/Hot drinks/4.Mocha.jpg" },
+    { "id": 5, "name": "Hot Chocolate", "price": 4.25, "description": "Rich chocolate drink", "image": "img/menu/Hot drinks/5.Hot Chocolate.jpg" },
+    { "id": 6, "name": "Chai Latte", "price": 4.5, "description": "Spiced tea latte", "image": "img/menu/Hot drinks/6.Chai Latte.png" },
+    { "id": 7, "name": "Americano", "price": 3.75, "description": "Espresso with hot water", "image": "img/menu/Hot drinks/7.Americano.jpg" },
+    { "id": 8, "name": "Flat White", "price": 4.5, "description": "Velvety milk coffee", "image": "img/menu/Hot drinks/8.Flat White.jpg" },
+    { "id": 9, "name": "Macchiato", "price": 3.95, "description": "Espresso with milk foam", "image": "img/menu/Hot drinks/9.Macchiato.jpg" },
+    { "id": 10, "name": "Turkish Coffee", "price": 3.25, "description": "Strong traditional coffee", "image": "img/menu/Hot drinks/10.Turkish Coffee.jpg" },
+    { "id": 11, "name": "Green Tea", "price": 3.0, "description": "Hot healthy green tea", "image": "img/menu/Hot drinks/11.Green Tea.jpg" }
+  ],
+
+  "Cold Drinks": [
+    { "id": 12, "name": "Iced Coffee", "price": 4.0, "description": "Cold brewed coffee", "image": "img/menu/Cold Drinks/1.Iced Coffee.png" },
+    { "id": 13, "name": "Iced Latte", "price": 4.75, "description": "Cold milk coffee", "image": "img/menu/Cold Drinks/2.Iced Latte.jpg" },
+    { "id": 14, "name": "Frappuccino", "price": 5.5, "description": "Blended iced coffee", "image": "img/menu/Cold Drinks/3.Frappuccino.jpg" },
+    { "id": 15, "name": "Iced Tea", "price": 3.5, "description": "Refreshing iced tea", "image": "img/menu/Cold Drinks/4.Iced Tea.jpg" },
+    { "id": 16, "name": "Lemonade", "price": 3.75, "description": "Fresh lemon drink", "image": "img/menu/Cold Drinks/5.Lemonade.jpg" },
+    { "id": 17, "name": "Smoothie", "price": 6.0, "description": "Mixed fruit smoothie", "image": "img/menu/Cold Drinks/6.Smoothie.jpg" },
+    { "id": 18, "name": "Milkshake", "price": 5.25, "description": "Creamy milkshake", "image": "img/menu/Cold Drinks/7.Milkshake.jpg" },
+    { "id": 19, "name": "Cold Brew", "price": 4.5, "description": "Slow brewed coffee", "image": "img/menu/Cold Drinks/8.Cold Brew.jpg" },
+    { "id": 20, "name": "Iced Mocha", "price": 5.0, "description": "Cold chocolate coffee", "image": "img/menu/Cold Drinks/9.Iced Mocha.jpg" }
+  ],
+
+  "Desserts": [
+    { "id": 21, "name": "Chocolate Cake", "price": 5.5, "description": "Rich chocolate cake", "image": "img/menu/Desserts/1.Chocolate Cake.jpg" },
+    { "id": 22, "name": "Cheesecake", "price": 6.0, "description": "Creamy cheesecake", "image": "img/menu/Desserts/2.Cheesecake.jpg" },
+    { "id": 23, "name": "Tiramisu", "price": 6.5, "description": "Italian dessert", "image": "img/menu/Desserts/3.Tiramisu.jpg" },
+    { "id": 24, "name": "Croissant", "price": 3.5, "description": "Buttery pastry", "image": "img/menu/Desserts/4.Croissant.jpg" },
+    { "id": 25, "name": "Muffin", "price": 3.25, "description": "Fresh baked muffin", "image": "img/menu/Desserts/5.Muffin.png" },
+    { "id": 26, "name": "Cookie", "price": 2.5, "description": "Chocolate chip cookie", "image": "img/menu/Desserts/6.Cookie.jpg" },
+    { "id": 27, "name": "Brownie", "price": 3.75, "description": "Fudgy chocolate brownie", "image": "img/menu/Desserts/7.Brownie.jpg" },
+    { "id": 28, "name": "Donut", "price": 2.75, "description": "Glazed donut", "image": "img/menu/Desserts/8.Donut.jpg" },
+    { "id": 29, "name": "Cupcake", "price": 3.5, "description": "Vanilla cupcake", "image": "img/menu/Desserts/9.Cupcake.jpg" },
+    { "id": 30, "name": "Apple Pie", "price": 4.25, "description": "Classic apple pie", "image": "img/menu/Desserts/10.Apple Pie.jpg" },
+    { "id": 31, "name": "Pancakes", "price": 5.0, "description": "Fluffy pancakes", "image": "img/menu/Desserts/11.Pancakes.jpg" },
+    { "id": 32, "name": "Waffles", "price": 5.5, "description": "Crispy waffles", "image": "img/menu/Desserts/12.Waffles.jpg" },
+    { "id": 33, "name": "Ice Cream", "price": 4.0, "description": "Vanilla ice cream", "image": "img/menu/Desserts/13.Ice Cream.jpg" },
+    { "id": 34, "name": "Fruit Tart", "price": 5.75, "description": "Fresh fruit tart", "image": "img/menu/Desserts/14.Fruit Tart.jpg" },
+    { "id": 35, "name": "Pudding", "price": 3.75, "description": "Creamy pudding", "image": "img/menu/Desserts/15.Pudding.jpg" }
+  ],
+
+  "Breakfast": [
+    { "id": 36, "name": "Eggs & Toast", "price": 4.5, "description": "Scrambled eggs with toast", "image": "img/menu/Breakfast/1.Eggs & Toast.jpg" },
+    { "id": 37, "name": "Omelette", "price": 5.0, "description": "Cheese & veggie omelette", "image": "img/menu/Breakfast/2.Omelette.jpg" },
+    { "id": 38, "name": "Avocado Toast", "price": 5.75, "description": "Avocado on toasted bread", "image": "img/menu/Breakfast/3.Avocado Toast.jpg" },
+    { "id": 39, "name": "French Toast", "price": 5.25, "description": "Sweet french toast", "image": "img/menu/Breakfast/4.French Toast.jpg" },
+    { "id": 40, "name": "Breakfast Sandwich", "price": 6.0, "description": "Egg & cheese sandwich", "image": "img/menu/Breakfast/5.Breakfast Sandwich.jpg" },
+    { "id": 41, "name": "Croissant & Butter", "price": 4.0, "description": "Fresh croissant with butter", "image": "img/menu/Breakfast/6.Croissant & Butter.jpg" },
+    { "id": 42, "name": "Granola Bowl", "price": 5.5, "description": "Granola with yogurt & fruit", "image": "img/menu/Breakfast/7.Granola Bowl.jpg" },
+    { "id": 43, "name": "Pancake Breakfast", "price": 6.25, "description": "Pancakes with syrup", "image": "img/menu/Breakfast/8.Pancake Breakfast.jpg" }
+  ]
+}
